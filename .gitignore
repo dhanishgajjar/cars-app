@@ -45,3 +45,4 @@ Thumbs.db
 
 # Secrets
 scripts/service-account.json
+.claude/
