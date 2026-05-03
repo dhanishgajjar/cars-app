@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "import": "tsx scripts/import.ts"
+    "import": "tsx scripts/import.ts",
+    "postinstall": "node scripts/patch-govuk.mjs"
   },
   "private": true,
   "packageManager": "npm@11.13.0",
@@ -19,7 +20,9 @@
     "@angular/forms": "^21.2.0",
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
-    "firebase": "^12.12.1",
+    "csv-stringify": "^6.7.0",
+    "firebase": "^11.10.0",
+    "govuk-frontend": "^6.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
