@@ -7,6 +7,7 @@ interface CsvRow {
   name: string;
   mpg: string;
   cylinders: string;
+  displacement: string;
   horsepower: string;
   weight: string;
   acceleration: string;
@@ -28,6 +29,7 @@ async function main() {
     name: row.name,
     mpg: Number(row.mpg),
     cylinders: Number(row.cylinders),
+    displacement: Number(row.displacement),
     horsepower: Number(row.horsepower),
     weight: Number(row.weight),
     acceleration: Number(row.acceleration),
